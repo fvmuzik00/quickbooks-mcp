@@ -128,7 +128,7 @@ Follow the same steps as Option 1 above.
 ### 2. Clone and Build
 
 ```bash
-git clone https://github.com/laf-rge/quickbooks-mcp.git
+git clone https://github.com/fvmuzik00/quickbooks-mcp.git
 cd quickbooks-mcp
 npm install
 npm run build
